@@ -27,4 +27,4 @@ Third-party components retain their own license and attribution terms. See [THIR
 
 ## Integrity
 
-When a release is published, verify its files against the included SHA-256 manifest. Checksums establish integrity only; they do not certify safety, provenance, or licensing.
+The package checksum inventory is published at [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt). The prepared ZIP itself has SHA-256 `1FBCC7E541F25632E11FCFF407A6FAEA586335815689FEA4532E14BF472C4F8D` and size 579,301,946 bytes. When a release is published, verify the downloaded archive and its extracted files against the relevant hashes. Checksums establish integrity only; they do not certify safety, provenance, or licensing.
